@@ -1,19 +1,19 @@
 /* ===== DESIGN TOKENS ===== */
 :root {
   /* Color */
-  --color-bg: #0E0D0C;
-  --color-bg-alt: #17150F;
-  --color-surface: #1C1A17;
-  --color-surface-raised: #232019;
+  --color-bg: #493328;
+  --color-bg-alt: #563D2D;
+  --color-surface: #604534;
+  --color-surface-raised: #70523F;
   --color-line: rgba(237, 232, 224, 0.1);
   --color-line-strong: rgba(237, 232, 224, 0.18);
 
-  --color-text: #EDE8E0;
-  --color-text-dim: rgba(237, 232, 224, 0.62);
-  --color-text-faint: rgba(237, 232, 224, 0.38);
+  --color-text: #FFF8EE;
+  --color-text-dim: rgba(255, 245, 229, 0.88);
+  --color-text-faint: rgba(255, 240, 217, 0.78);
 
-  --color-gold: #C9A368;
-  --color-gold-bright: #E0C088;
+  --color-gold: #F1C58A;
+  --color-gold-bright: #FFE0AF;
   --color-clay: #8B5A3C;
 
   /* Type */

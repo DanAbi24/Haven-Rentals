@@ -21,8 +21,8 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(14,13,12,0.35) 0%, rgba(14,13,12,0.15) 30%, rgba(14,13,12,0.55) 75%, rgba(14,13,12,0.92) 100%),
-    linear-gradient(90deg, rgba(14,13,12,0.5) 0%, rgba(14,13,12,0) 45%);
+    linear-gradient(180deg, rgba(54,32,17,.44), transparent 24%, rgba(86,51,28,.10) 48%, rgba(73,51,40,.88) 100%),
+    radial-gradient(ellipse at 10% 76%, rgba(47,25,12,.65), transparent 65%);
 }
 
 .hero-content {
