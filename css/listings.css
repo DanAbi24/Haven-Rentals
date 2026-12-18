@@ -292,12 +292,16 @@
   font-size: 0.88rem;
   font-weight: 500;
   border-radius: var(--radius-sm);
-  transition: background var(--dur-fast) var(--ease-soft), color var(--dur-fast) var(--ease-soft);
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease;
   white-space: nowrap;
 }
 
-.listing-book-btn:hover {
-  background: var(--color-gold);
+.listing-book-btn:hover,
+.listing-book-btn:focus-visible,
+.listing-book-btn:active {
+  background-color: #ffe18a;
+  border-color: #ffebad;
+  box-shadow: 0 0 14px rgba(255, 207, 77, .32);
   color: #181410;
 }
 
