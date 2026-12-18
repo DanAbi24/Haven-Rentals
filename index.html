@@ -11,10 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <!-- Preload hero poster so it shows instantly before video loads -->
-  <link rel="preload" as="image" href="images/hero-poster.jpg">
+  <link rel="preload" as="image" href="images/hero-poster.webp">
 
   <!-- Preload first listing's first room image (above-the-fold after scroll) -->
-  <link rel="preload" as="image" href="images/rooms/sitting-room.png">
 
   <!-- Fonts with display=swap so text shows immediately while fonts load -->
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -45,7 +44,7 @@
 
   <!-- ===== HERO ===== -->
   <section class="hero" id="home">
-    <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.jpg">
+    <video class="hero-video" autoplay muted loop playsinline poster="images/hero-poster.webp">
       <source src="videos/hero-loop.mp4" type="video/mp4" />
     </video>
     <div class="hero-scrim"></div>
@@ -110,7 +109,7 @@
     </div>
 
     <div class="listings-grid" id="listingsGrid">
-      <!-- Listing cards injected by js/listings-data.js + js/listings.js -->
+      <!-- Listing cards injected by js/listings-data.js?v=webp1 + js/listings.js -->
     </div>
   </section>
 
